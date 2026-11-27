@@ -1,1 +1,5 @@
-# Actividad-4-POO
+# Universidad Nacional de Colombia - Sede Medellín
+
+## Actividad 4 - Programación Orientada a Objetos
+
+**Estudiante:** Ricardo Cancini
